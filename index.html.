@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOURCEDBYTKS | Premium Resale</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080609;color:white;font-family:Arial,sans-serif}
+header{padding:22px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #342044}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a000ff}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:12px}
+.hero{min-height:470px;padding:85px 7%;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 75% 40%,#510080 0%,#160522 35%,#080609 75%)}
+.hero small{color:#c36aff;letter-spacing:5px;font-weight:bold}
+.hero h1{font-size:clamp(48px,10vw,100px);font-weight:1000;line-height:.95;margin:20px 0;text-shadow:3px 3px #7500bd}
+.hero h1 span{color:#a500ff}
+.hero p{color:#ccc;letter-spacing:2px;font-size:13px}
+.btn{display:inline-block;background:#9500ed;color:white;text-decoration:none;padding:15px 25px;margin-top:28px;width:max-content;font-weight:bold;font-size:12px;letter-spacing:2px}
+.section{padding:65px 7%}
+.heading{font-size:30px;margin-bottom:12px}
+.heading span{color:#a500ff}
+.sub{color:#999;font-size:13px;margin-bottom:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.product{background:#130d18;border:1px solid #342044;padding:12px}
+.product-art{height:210px;background:linear-gradient(145deg,#321047,#090609);display:flex;align-items:center;justify-content:center;color:#c77bff;font-size:42px}
+.product h3{font-size:15px;margin:15px 0 8px}
+.product p{font-size:12px;color:#aaa}
+.product a{display:block;text-align:center;background:#7900c4;color:white;text-decoration:none;padding:12px;margin-top:15px;font-size:11px;font-weight:bold;letter-spacing:1px}
+.about{background:#130b19;text-align:center}
+.about p{max-width:600px;margin:15px auto;color:#bbb;line-height:1.8;font-size:14px}
+.socials{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:25px}
+.socials a{color:#c36aff;text-decoration:none;font-size:13px}
+footer{text-align:center;padding:30px;color:#777;border-top:1px solid #342044;font-size:11px}
+@media(max-width:600px){header{flex-wrap:wrap;gap:15px}nav a{margin-left:10px}.hero{min-height:390px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SOURCEDBY<span>TKS</span></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#shop">SHOP</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<small>THE HOME OF PREMIUM RESELLING</small>
+<h1>SOURCED<br>BY<span>TKS.</span></h1>
+<p>T.SELLZ × SSELLZ × KAYZSELLZ</p>
+<a class="btn" href="#shop">EXPLORE THE COLLECTION →</a>
+</section>
+
+<section class="section" id="shop">
+<h2 class="heading">THE <span>COLLECTION.</span></h2>
+<p class="sub">PREMIUM FINDS. EXCLUSIVE SOURCING. WORLDWIDE ORDERS.</p>
+
+<div class="products">
+<div class="product">
+<div class="product-art">👟</div>
+<h3>SNEAKERS</h3>
+<p>Discover our sneaker collection.</p>
+<a href="https://www.instagram.com/sourcedbytks/">ENQUIRE TO ORDER</a>
+</div>
+<div class="product">
+<div class="product-art">👕</div>
+<h3>CLOTHING</h3>
+<p>Explore our latest clothing finds.</p>
+<a href="https://www.instagram.com/sourcedbytks/">ENQUIRE TO ORDER</a>
+</div>
+<div class="product">
+<div class="product-art">👜</div>
+<h3>ACCESSORIES</h3>
+<p>Find your next statement piece.</p>
+<a href="https://www.instagram.com/sourcedbytks/">ENQUIRE TO ORDER</a>
+</div>
+</div>
+</section>
+
+<section class="section about" id="about">
+<h2 class="heading">WHO ARE <span>WE?</span></h2>
+<p>Welcome to SOURCEDBYTKS. Three sellers, one vision. We bring you premium sourced fashion, sneakers and accessories. Our aim is to deliver quality finds and a smooth shopping experience to customers worldwide.</p>
+<p>T.SELLZ × SSELLZ × KAYZSELLZ</p>
+</section>
+
+<section class="section" id="contact">
+<h2 class="heading">GET IN <span>TOUCH.</span></h2>
+<p class="sub">Interested in an item? Contact our team to order.</p>
+<div class="socials">
+<a href="https://www.instagram.com/sourcedbytks/">INSTAGRAM</a>
+<a href="https://www.tiktok.com/@sourcedbytks">TIKTOK</a>
+<a href="https://www.snapchat.com/add/sourcedbytks1">SNAPCHAT</a>
+</div>
+</section>
+
+<footer>
+© 2026 SOURCEDBYTKS. ALL RIGHTS RESERVED.
+<br><br>THREE SELLERS. ONE BRAND.
+</footer>
+
+</body>
+</html>
