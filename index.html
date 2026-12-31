@@ -1,27 +1,351 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>SOURCEDBYTKS | Reference Slots</title>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOURCEDBYTKS | Official</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#09070d;color:#fff;font-family:Arial,sans-serif}
-header{text-align:center;padding:42px 18px 28px;background:radial-gradient(ellipse at top,#482064,#09070d 75%)}
-h1{font-size:clamp(30px,7vw,54px);letter-spacing:3px;margin:0}h1 span{color:#bd75ff}
-header p{color:#d2c4dc;letter-spacing:2px;font-size:12px}
-.notice{max-width:850px;margin:22px auto 0;padding:15px;border:1px solid #bd75ff;line-height:1.6;font-size:13px}
-main{max-width:1200px;margin:auto;padding:35px 18px 65px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.slot{background:#17101e;border:1px solid #513366;overflow:hidden}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:2px;background:#21152b}
-.photos img{width:100%;height:270px;object-fit:contain;background:#f7f7f7}
-.slot h2{font-size:16px;padding:17px;margin:0}
-footer{text-align:center;border-top:1px solid #30203d;padding:24px;color:#a99caf;font-size:11px;letter-spacing:2px}
-</style></head><body>
-<header><h1>SOURCED<span>BYTKS</span></h1><p>COLLECTION VISUAL REFERENCE</p>
-<div class="notice"><strong>REFERENCE ONLY.</strong><br>
-These images are displayed for visual reference only and do not make any claim about product authenticity.</div></header>
-<main><div class="grid"><article class="slot"><div class="photos"><img src="images/tracksuits-1.jpg" alt="Tracksuits — visual reference"></div><h2>Tracksuits — visual reference</h2></article>
-<article class="slot"><div class="photos"><img src="images/hoodies-1.jpg" alt="Essentials Fear of God — visual reference"></div><h2>Essentials Fear of God — visual reference</h2></article>
-<article class="slot"><div class="photos"><img src="images/shoes-1.jpg" alt="Jordans / ASICS P-6000 — visual reference"></div><h2>Jordans / ASICS P-6000 — visual reference</h2></article>
-<article class="slot"><div class="photos"><img src="images/beanies-1.jpg" alt="LV / Moncler beanies — visual reference"></div><h2>LV / Moncler beanies — visual reference</h2></article>
-<article class="slot"><div class="photos"><img src="images/pouches-1.jpg" alt="LV Trio pouches — visual reference"></div><h2>LV Trio pouches — visual reference</h2></article>
-<article class="slot"><div class="photos"><img src="images/coats-1.jpg" alt="Burberry / Moncler Maya outerwear — visual reference"><img src="images/coats-2.jpg" alt="Burberry / Moncler Maya outerwear — visual reference"></div><h2>Burberry / Moncler Maya outerwear — visual reference</h2></article></div></main>
-<footer>SOURCEDBYTKS · REFERENCE ONLY · NOT FOR SALE</footer></body></html>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Montserrat:wght@400;600;700;900&display=swap');
+
+:root {
+  --purple:#9b35ff;
+  --silver:#d8d8e2;
+  --black:#070609;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--black);
+  color:white;
+  font-family:Montserrat,Arial,sans-serif;
+  overflow-x:hidden;
+}
+body:before{
+  content:"";
+  position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:
+    radial-gradient(ellipse at 15% 20%,#6510a52c,transparent 40%),
+    radial-gradient(ellipse at 90% 70%,#8b24ff20,transparent 40%);
+}
+header{
+  position:sticky;top:0;z-index:20;
+  background:#08060deF;
+  border-bottom:1px solid #9b35ff66;
+  padding:18px 5%;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:15px;flex-wrap:wrap;
+  backdrop-filter:blur(15px);
+}
+.logo{
+  font-family:Orbitron,sans-serif;font-weight:900;
+  letter-spacing:2px;font-size:21px;
+}
+.logo span{color:var(--purple)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{
+  color:#ddd;text-decoration:none;font-size:10px;
+  font-weight:700;letter-spacing:1px;
+}
+nav a:hover{color:var(--purple)}
+.hero{
+  min-height:80vh;padding:65px 5% 45px;
+  display:flex;flex-direction:column;justify-content:center;
+  text-align:center;align-items:center;
+}
+.eyebrow{
+  color:var(--purple);font-size:11px;letter-spacing:5px;
+  font-weight:900;margin-bottom:18px;
+}
+h1{
+  font-family:Orbitron,sans-serif;
+  font-size:clamp(38px,9vw,90px);
+  line-height:1.08;letter-spacing:-3px;
+  text-shadow:0 0 30px #9b35ff88;
+}
+h1 span{color:var(--purple)}
+.hero p{
+  color:#aaa;margin:20px auto 28px;
+  max-width:550px;line-height:1.8;font-size:13px;
+}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{
+  padding:14px 22px;border:1px solid var(--purple);
+  color:white;text-decoration:none;font-size:10px;
+  font-weight:900;letter-spacing:2px;
+  transition:.25s;
+}
+.btn.primary{background:var(--purple);box-shadow:0 0 25px #9b35ff66}
+.btn:hover{transform:translateY(-4px);box-shadow:0 0 28px #9b35ff99}
+.slideshow{
+  width:min(850px,100%);margin:45px auto 0;
+  position:relative;border:1px solid #9b35ff88;
+  padding:8px;background:#100b17;
+  box-shadow:0 0 45px #8c22ff35;
+}
+.slide{display:none;position:relative}
+.slide.active{display:block;animation:fade .7s}
+.slide img{
+  width:100%;height:clamp(230px,55vw,480px);
+  object-fit:contain;background:#08070b;display:block;
+}
+.slide-caption{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:20px 12px;
+  background:linear-gradient(transparent,#080609ed);
+  font-family:Orbitron,sans-serif;font-size:clamp(12px,3vw,19px);
+  letter-spacing:2px;
+}
+.slide-caption small{
+  display:block;color:var(--purple);font:700 9px Montserrat;
+  letter-spacing:3px;margin-bottom:7px;
+}
+.slide-arrow{
+  position:absolute;top:45%;border:0;
+  background:#8e27e9;color:white;padding:12px;
+  font-size:20px;cursor:pointer;
+}
+.prev{left:12px}.next{right:12px}
+.dots{display:flex;justify-content:center;gap:9px;padding:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:#555}
+.dot.active{background:var(--purple);box-shadow:0 0 12px var(--purple)}
+.reference{
+  color:#888;font-size:9px;letter-spacing:2px;
+  margin-top:14px;
+}
+section{padding:85px 6%;scroll-margin-top:85px}
+.section-tag{
+  color:var(--purple);font-size:10px;letter-spacing:5px;
+  font-weight:900;margin-bottom:12px;
+}
+.section-title{
+  font-family:Orbitron,sans-serif;
+  font-size:clamp(27px,6vw,48px);
+  margin-bottom:30px;
+}
+.section-title span{color:var(--purple)}
+.announcements{
+  background:linear-gradient(135deg,#130b1d,#080609 65%);
+  border-top:1px solid #9b35ff44;
+  border-bottom:1px solid #9b35ff44;
+}
+.announcement-card{
+  max-width:850px;margin:auto;padding:30px;
+  border:1px solid #9b35ff88;
+  background:linear-gradient(120deg,#241032,#100c16);
+  box-shadow:0 0 35px #9b35ff22;
+  position:relative;overflow:hidden;
+}
+.announcement-card:after{
+  content:"";position:absolute;width:150px;height:150px;
+  border-radius:50%;background:#a435ff20;filter:blur(30px);
+  right:-30px;top:-50px;
+}
+.announcement-card .new{
+  display:inline-block;background:var(--purple);
+  padding:7px 12px;font-size:9px;font-weight:900;
+  letter-spacing:2px;margin-bottom:18px;
+}
+.announcement-card h3{
+  font-family:Orbitron,sans-serif;font-size:clamp(20px,4vw,30px);
+  margin-bottom:12px;
+}
+.announcement-card p{color:#bbb;font-size:13px;line-height:1.8}
+.card-section{text-align:center}
+.business-card{
+  max-width:580px;margin:35px auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;
+}
+.business-card>div{
+  min-height:190px;padding:25px 12px;
+  border:1px solid #a43cff;
+  background:linear-gradient(145deg,#21102e,#09080c 70%);
+  box-shadow:0 0 25px #9b35ff22;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.card-front h3{
+  font-family:Orbitron,sans-serif;font-size:clamp(17px,4vw,25px);
+  letter-spacing:1px;
+}
+.card-front h3 span{color:var(--purple)}
+.card-front p{font-size:9px;color:#bbb;margin-top:12px;letter-spacing:1px}
+.card-back h3{font-family:Orbitron,sans-serif;color:var(--purple);margin-bottom:13px}
+.card-back p{font-size:10px;line-height:2;color:#ddd}
+.socials{
+  background:radial-gradient(ellipse at center,#38105255,transparent 65%);
+  text-align:center;
+}
+.social-grid{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:13px;
+  max-width:750px;margin:30px auto;
+}
+.social-link{
+  min-width:135px;padding:18px 16px;
+  border:1px solid #8f31d7;background:#100c16;
+  text-decoration:none;color:white;font-size:11px;
+  font-weight:900;letter-spacing:1px;transition:.25s;
+}
+.social-link:hover{
+  background:var(--purple);transform:translateY(-5px);
+  box-shadow:0 0 25px #9b35ff77;
+}
+.contact{text-align:center;background:#0c0910}
+.contact p{color:#aaa;font-size:13px;line-height:2}
+footer{
+  padding:28px 15px;text-align:center;
+  border-top:1px solid #9b35ff55;
+  color:#777;font-size:10px;letter-spacing:2px;
+}
+footer span{color:var(--purple)}
+@keyframes fade{from{opacity:.3}to{opacity:1}}
+@media(max-width:550px){
+  header{justify-content:center}
+  nav{justify-content:center;gap:13px}
+  nav a{font-size:9px}
+  .business-card{grid-template-columns:1fr}
+  section{padding:65px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SOURCED<span>BY</span>TKS</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#announcements">ANNOUNCEMENTS</a>
+    <a href="#business-card">BUSINESS CARD</a>
+    <a href="#socials">SOCIALS</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="eyebrow">THREE MINDS. ONE SOURCE.</div>
+  <h1>BUILT <span>DIFFERENT.</span><br>STAY SOURCED.</h1>
+  <p>Welcome to SOURCEDBYTKS. Keep up with our latest updates and follow our journey.</p>
+  <div class="buttons">
+    <a class="btn primary" href="#announcements">LATEST NEWS</a>
+    <a class="btn" href="#socials">FIND OUR SOCIALS</a>
+  </div>
+
+  <div class="slideshow">
+    <div class="slide active">
+      <img src="tracksuits-1.jpg" alt="Tracksuit reference">
+      <div class="slide-caption"><small>01 / VISUAL REFERENCE</small>TRACKSUITS</div>
+    </div>
+    <div class="slide">
+      <img src="hoodies-1.jpg" alt="Hoodie reference">
+      <div class="slide-caption"><small>02 / VISUAL REFERENCE</small>HOODIES</div>
+    </div>
+    <div class="slide">
+      <img src="shoes-1.jpg" alt="Shoes reference">
+      <div class="slide-caption"><small>03 / VISUAL REFERENCE</small>FOOTWEAR</div>
+    </div>
+    <div class="slide">
+      <img src="beanies-1.jpg" alt="Beanie reference">
+      <div class="slide-caption"><small>04 / VISUAL REFERENCE</small>BEANIES</div>
+    </div>
+    <div class="slide">
+      <img src="pouches-1.jpg" alt="Pouch reference">
+      <div class="slide-caption"><small>05 / VISUAL REFERENCE</small>POUCHES</div>
+    </div>
+    <div class="slide">
+      <img src="coats-1.jpg" alt="Coat reference">
+      <div class="slide-caption"><small>06 / VISUAL REFERENCE</small>COATS</div>
+    </div>
+    <div class="slide">
+      <img src="coats-2.jpg" alt="Puffer reference">
+      <div class="slide-caption"><small>07 / VISUAL REFERENCE</small>PUFFERS</div>
+    </div>
+    <button class="slide-arrow prev" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="slide-arrow next" onclick="moveSlide(1)">&#10095;</button>
+    <div class="dots" id="dots"></div>
+  </div>
+  <div class="reference">IMAGES DISPLAYED FOR VISUAL REFERENCE ONLY</div>
+</section>
+
+<section class="announcements" id="announcements">
+  <div class="section-tag">WHAT'S HAPPENING</div>
+  <h2 class="section-title">LATEST <span>ANNOUNCEMENTS</span></h2>
+  <div class="announcement-card">
+    <div class="new">LATEST UPDATE</div>
+    <h3>WELCOME TO SOURCEDBYTKS</h3>
+    <p>Three minds. One vision. This is the official home of SOURCEDBYTKS. Follow our socials to stay updated with everything happening.</p>
+  </div>
+</section>
+
+<section class="card-section" id="business-card">
+  <div class="section-tag">OUR IDENTITY</div>
+  <h2 class="section-title">THE <span>BUSINESS CARD</span></h2>
+  <div class="business-card">
+    <div class="card-front">
+      <h3>SOURCED<span>BY</span>TKS</h3>
+      <p>T.SELLZ × SSELLZ × KAYZSELLZ</p>
+    </div>
+    <div class="card-back">
+      <h3>FIND US</h3>
+      <p>SNAPCHAT: sourcedbytks1</p>
+      <p>TIKTOK: sourcedbytks</p>
+      <p>INSTAGRAM: sourcedbytks</p>
+    </div>
+  </div>
+</section>
+
+<section class="socials" id="socials">
+  <div class="section-tag">STAY CONNECTED</div>
+  <h2 class="section-title">FOLLOW <span>THE MOVEMENT</span></h2>
+  <div class="social-grid">
+    <a class="social-link" href="https://www.tiktok.com/@sourcedbytks" target="_blank">TIKTOK ↗</a>
+    <a class="social-link" href="https://www.instagram.com/sourcedbytks" target="_blank">INSTAGRAM ↗</a>
+    <a class="social-link" href="https://www.snapchat.com/add/sourcedbytks1" target="_blank">SNAPCHAT ↗</a>
+    <a class="social-link" href="https://www.vinted.co.uk/member/3193692437-sourcedbytks" target="_blank">VINTED ↗</a>
+    <a class="social-link" href="https://www.depop.com/khwan_159/" target="_blank">DEPOP ↗</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-tag">GET IN TOUCH</div>
+  <h2 class="section-title">CONTACT <span>US</span></h2>
+  <p>For enquiries, updates and general questions,<br>reach out through our social media pages.</p>
+  <div class="buttons" style="margin-top:25px">
+    <a class="btn primary" href="https://www.instagram.com/sourcedbytks" target="_blank">MESSAGE US</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  SOURCED<span>BY</span>TKS · T.SELLZ × SSELLZ × KAYZSELLZ
+</footer>
+
+<script>
+let currentSlide=0;
+const slides=document.querySelectorAll('.slide');
+const dotsBox=document.getElementById('dots');
+let timer;
+
+slides.forEach((slide,i)=>{
+  const dot=document.createElement('span');
+  dot.className='dot'+(i===0?' active':'');
+  dot.addEventListener('click',()=>showSlide(i));
+  dotsBox.appendChild(dot);
+});
+
+function showSlide(n){
+  currentSlide=(n+slides.length)%slides.length;
+  slides.forEach((slide,i)=>slide.classList.toggle('active',i===currentSlide));
+  document.querySelectorAll('.dot').forEach((dot,i)=>dot.classList.toggle('active',i===currentSlide));
+}
+function moveSlide(n){
+  showSlide(currentSlide+n);
+  restartTimer();
+}
+function restartTimer(){
+  clearInterval(timer);
+  timer=setInterval(()=>showSlide(currentSlide+1),4000);
+}
+restartTimer();
+</script>
+</body>
+</html>
